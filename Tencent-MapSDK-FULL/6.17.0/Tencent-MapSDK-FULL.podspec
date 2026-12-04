@@ -6,8 +6,8 @@ Pod::Spec.new do |s|
     s.license          = { :type => 'MIT' }
     s.author           = { 'TencentLBS' => 'tencentlbspod@outlook.com' }
         s.source           = {
-      :http => 'https://framework-70105.njc.vod.tencent-cloud.com/map/result/QMapKitNavi_6.17.0-1796391840.zip',
-      :sha256 => 'a3679a144773cb8782453142387d9986f2c1a0446e0bff49b3dc0e39f18f4786'
+      :http => 'https://framework-70105.njc.vod.tencent-cloud.com/map/result/QMapKitNavi_6.17.0-1796398607.zip',
+      :sha256 => 'bb083412c256a35ef8dad43f4ead5ad50312a162616bd718f474f569a2d6c810'
     }
 
     s.ios.deployment_target = '12.0'
