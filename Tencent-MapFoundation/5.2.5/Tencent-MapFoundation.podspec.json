@@ -10,8 +10,8 @@
     "TencentLBS": "tencentlbspod@outlook.com"
   },
   "source": {
-    "http": "https://framework-70105.njc.vod.tencent-cloud.com/mapFoundation/result/QMapFoundationKit_5.2.5-1791858319.zip",
-    "sha256": "0e5bc084d716875943710cedba89a37021e974d20123b00d1d640efa4e16034f"
+    "http": "https://framework-70105.njc.vod.tencent-cloud.com/mapFoundation/result/QMapFoundationKit_5.2.5-1794552604.zip",
+    "sha256": "4875a5bf65afc45e17ad83a479ef7f6903be822144f23cc76f1eb3c9b53dc7d8"
   },
   "vendored_frameworks": "QMapFoundationKit.framework",
   "platforms": {
