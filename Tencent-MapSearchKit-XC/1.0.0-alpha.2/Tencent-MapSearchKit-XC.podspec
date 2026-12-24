@@ -18,7 +18,5 @@ Pod::Spec.new do |s|
     s.frameworks = 'UIKit', 'Foundation', 'CoreLocation', 'Security'
     s.pod_target_xcconfig = { 'OTHER_LDFLAGS' => '-lObjC' }
 
-    # 对外版：依赖 QMapFoundationKit（QMapNetworkManager / QFoundationPrivacy）
-    # 与 Tencent-MapSDK-XC / Tencent-MapSDK-FULL-XC 依赖同一 Foundation pod，共存时由 CocoaPods 合并为一份
     s.dependency 'Tencent-MapFoundation-XC', '>= 5.2.4'
 end
