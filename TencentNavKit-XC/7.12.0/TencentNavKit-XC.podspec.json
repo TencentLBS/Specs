@@ -44,11 +44,23 @@
       "vendored_frameworks": "QMapFoundationKit.xcframework"
     },
     {
+      "name": "TencentNavMapSearchKit-XC",
+      "vendored_frameworks": "QMapSearchKit.xcframework",
+      "dependencies": {
+        "TencentNavKit-XC/TencentNavMapFoundationKit-XC": [
+
+        ]
+      }
+    },
+    {
       "name": "TencentNavMapKit-XC",
       "vendored_frameworks": "QMapKit.xcframework",
       "resources": "QMapKit.xcframework/ios-arm64/QMapKit.framework/QMapKit.bundle",
       "dependencies": {
         "TencentNavKit-XC/TencentNavMapFoundationKit-XC": [
+
+        ],
+        "TencentNavKit-XC/TencentNavMapSearchKit-XC": [
 
         ]
       }
